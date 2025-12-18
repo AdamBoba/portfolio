@@ -1,8 +1,8 @@
 
-import { motion } from 'framer-motion';
+import { motion, Variants } from 'framer-motion';
 
 const Hero = () => {
-    const letterVariant = {
+    const letterVariant: Variants = {
         hidden: { y: 20, opacity: 0, filter: "blur(10px)" },
         visible: {
             y: 0,
